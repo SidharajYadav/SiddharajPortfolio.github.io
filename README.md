@@ -2,7 +2,7 @@
 
 Personal portfolio built with React, TypeScript and Vite, styled with hand-written CSS design tokens (Hallmark's Ink theme: plain black and white, Epilogue and IBM Plex Mono).
 
-Live: https://sidharajyadav.github.io/SiddharajPortfolio.github.io1/
+Live: https://sidharajyadav.github.io/SiddharajPortfolio.github.io/
 
 ## Features
 
@@ -23,7 +23,7 @@ Requires Node 22 (see `.nvmrc`).
 ```bash
 nvm use
 npm install
-npm run dev        # http://localhost:5173/SiddharajPortfolio.github.io1/
+npm run dev        # http://localhost:5173/SiddharajPortfolio.github.io/
 ```
 
 | Script            | What it does                       |
