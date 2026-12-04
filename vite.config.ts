@@ -2,8 +2,8 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// Project-site URL: https://sidharajyadav.github.io/SiddharajPortfolio.github.io1/
-const BASE_PATH = '/SiddharajPortfolio.github.io1/';
+// Project-site URL: https://sidharajyadav.github.io/SiddharajPortfolio.github.io/
+const BASE_PATH = '/SiddharajPortfolio.github.io/';
 
 export default defineConfig({
   base: BASE_PATH,
